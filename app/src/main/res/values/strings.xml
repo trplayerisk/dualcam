@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DualCam</string>
+    <string name="role_title">DualCam — Çoklu Kamera</string>
+    <string name="role_subtitle">Bu cihazı hangi rolde kullanmak istiyorsun?</string>
+    <string name="role_remote_title">Uzak Kamera</string>
+    <string name="role_remote_desc">Honor Pad X9 — bu cihazın kamerasını ağdaki Monitöre yayınlar</string>
+    <string name="role_monitor_title">Ana Kamera / Monitör</string>
+    <string name="role_monitor_desc">Redmi Note 13 Pro 5G — ağdaki uzak kameraları bulur ve görüntüler</string>
+    <string name="status_waiting">Bağlantı bekleniyor…</string>
+    <string name="status_advertising">Ağda yayında: %1$s</string>
+    <string name="status_searching">Ağda cihaz aranıyor…</string>
+    <string name="status_connected">Bağlandı: %1$s</string>
+    <string name="status_streaming">Yayın akıyor</string>
+    <string name="device_name_hint">Cihaz adı</string>
+    <string name="btn_start">Başlat</string>
+    <string name="btn_disconnect">Bağlantıyı Kes</string>
+    <string name="permission_denied">Kamera/Mikrofon izni verilmeden devam edilemez</string>
+</resources>
