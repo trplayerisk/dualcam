@@ -45,7 +45,7 @@ dependencies {
     implementation("androidx.activity:activity-ktx:1.9.1")
 
     // WebRTC (Google's prebuilt AAR, mirrored on Maven Central under this coordinate)
-    implementation("io.github.webrtc-sdk:android:125.6422.07.1")
+    implementation("io.github.webrtc-sdk:android:125.6422.06.1")
 
     // Coroutines, for socket/signaling work off the main thread
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
